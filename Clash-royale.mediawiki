@@ -25,24 +25,24 @@ On nous y indique donc le nom du deck, le contenu du deck, le joueur l'utilisant
 
 ==Esport==
 
-## _Evolution_
+==Evolution==
 <img width="792" height="373" alt="image" src="https://github.com/user-attachments/assets/3d221eb1-d8ac-429b-a35d-21f2d7c6de20" />
 
 Au fils du temps pour renouvler Le jeux, Supercell a fini par ajoutée differentes evolution.
 
 le concepte, ameliorer une carte en la posant plusieur fois (qui varie selon les cartes allant de 1 a 2) dans une partie qui a des capaciter ameliorer.
 de nos jour il existe  
-**37 evolution** dans le jeux dont par exemple :
+37 evolution dans le jeux dont par exemple :
  
-L'evolution du squelette qui, quant on la pose pour la troisieme fois permet au squelette de se dedoubler a chaque coups qu'il porte 
+*L'evolution du squelette qui, quant on la pose pour la troisieme fois permet au squelette de se dedoubler a chaque coups qu'il porte 
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/2270ad69-9251-433b-9c99-576873a300f8" />
 
-il y a aussi par exemple le canon evoluer qui lui aussi au bout de deux cicle lance de bombe au moment ou il est poser 
+*il y a aussi par exemple le canon evoluer qui lui aussi au bout de deux cicle lance de bombe au moment ou il est poser 
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/f43f54e2-724f-4ce1-9559-6c7825f4bcba" />
 
-la sorciere detiens aussi une evolution qui lui permet de recuperer des poins de vie pour chaqu'un de ces  squelette qui meurt 
+*la sorciere detiens aussi une evolution qui lui permet de recuperer des poins de vie pour chaqu'un de ces  squelette qui meurt 
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/63121ef5-6988-4672-964d-bdc405e2f802" />
  
