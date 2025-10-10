@@ -64,9 +64,27 @@ de nos jour il existe
 
 toutes ces evolution on reelement donner un second soufle au jeux et la rendue plus strategique 
 pour plus d'information vous pouvez visiter le site [[https://supercell.com/en/games/clashroyale/   Supercel]]
+pour avoir ces evolution il faut avoir des petit fragment d'evolution qui sont disponible dans la boutique ou dans le passe gratuit.
+il faut en rasamble 6 pour pouvoir une evolution complette donc attention a ne pas les utiliser betement 
+
+<img width="200" height="180" alt="image" src="https://github.com/user-attachments/assets/deca1950-fc68-4ca7-83d4-9bd07d704ad4" />
 
 
 ==Champion==
+En Octobre 2021 Supercel vont sortir un tout nouveux type de crate qui sont '''les champions''' : le jeux dispose actuellement de 8 champions.
+
+Ces cartes sont tres speciale car il ne peux en avoir qu'un seul par deck et ils ont tous des capaciter propre a chaqu'un qui leur permet d'etre extremement fort et indispensable dans la majoriter des decks qui sont souvent crée autour d'eux 
+voici quelque champion et leur capaciter : 
+
+*voici '''Le petit Prince''', cette carte est tres interesante car il attaque de plus en plus vite quand il ne bouge pas se qui permetde supprimer les grosse troupe tres rapidement. De plus la capaciter du petit Prince est d'appeler sont gardien qui est une uniter avec pas mal de point de vie qui permet de le proteger.
+<img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/812e35d7-d3bb-4e7c-9d64-57b0c5221e48" />
+
+* voici ''' La Reine Des Archeres''' cette championne est une carte tres forte car elle attaque de loins et fait de gros degat, de plus sa capaciter lui permet de se camoufler et augmente sa vitesse d'attaque se qui lui permet d'etre tres versatile et fait beaucoup de value ( le nombre d'elexire poser pour le nombre d'elxire que l'adversaire a poser
+<img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/193e6860-0770-47c4-935c-e5ebc374f5fd" />
+
+*voici ''' Le Roi Squelette''' , cette carte est un tank qui attaque au corps a corps en zone ,il detiens beaucoup de piont de vie et detiens aussi une capaciter special qui lui permet de recupere les ames de troupes qui meurt sur le plateau qui il est poser et qui apres l'activation fait apparetre des squelette pour le nombre d'ames recuperer se qui peut etre tres interesant que sa soit en attaque ou en defence 
+<img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/48f45405-feea-4471-b2b4-0c07e9741162" />
+
 
 ==Construction de deck==
 Pour jouer au jeu chaque joueur doit se composer un deck de 8 cartes. IL existe actuellement 121 cartes dans le jeu c'est qui implique une combinaison de plus de '''900 milliards''' de decks possible. Ainsi, chaque joueur peut librement créer son propre deck à sa guise. Malgrès tout, pour que le deck soit compétitif, il existes un ensembles de règles et de paramètre à savoir lors de la création d'un deck. Chaque carte possède des '''rôles''' bien distinct qui doivent être associé selon une certaine synergie :
