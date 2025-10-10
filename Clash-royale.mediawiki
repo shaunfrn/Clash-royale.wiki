@@ -1,10 +1,10 @@
 ==='''''CLASH ROYALE'''''===
 
-***
+
 
 ## <img width="814" height="360" alt="image" src="https://github.com/user-attachments/assets/879251f2-f92c-43ac-bf49-40ac40957db8" />
 
-***
+
 
 ==Présentation du jeu==
 
@@ -27,7 +27,7 @@ On nous y indique donc le nom du deck, le contenu du deck, le joueur l'utilisant
 
 ==Esport==
 
-## _Evolution_
+==Evolution==
 <img width="792" height="373" alt="image" src="https://github.com/user-attachments/assets/3d221eb1-d8ac-429b-a35d-21f2d7c6de20" />
 
 Au fils du temps pour renouvler Le jeux, Supercell a fini par ajoutée differentes evolution.
@@ -50,7 +50,7 @@ la sorciere detiens aussi une evolution qui lui permet de recuperer des poins de
  
 
 toutes ces evolution on reelement donner un second soufle au jeux et la rendue plus strategique 
-pour plus d'information vous pouvez visiter le site [Supercel](https://supercell.com/en/games/clashroyale/) 
+pour plus d'information vous pouvez visiter le site [[https://supercell.com/en/games/clashroyale/  Supercel]]
 
 
 ==Champion==
