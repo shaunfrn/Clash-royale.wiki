@@ -8,6 +8,8 @@
 
 ## _Présentation du jeu_
 
+Clash royale est un **jeu vidéo de duel stratégique en temps réel** sur mobile mettant en scènes les royales,les personnages mythiques de **Clash of clans**. Développer et édité par **Supercell** le jeu a pour but de gagner des 
+
 ## _Présentation de la companie_
 
 ## _Explication de la stratégie_
