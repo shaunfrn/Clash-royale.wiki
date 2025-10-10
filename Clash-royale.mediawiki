@@ -71,7 +71,7 @@ Pour jouer au jeu chaque joueur doit se composer un deck de 8 cartes. IL existe 
 *'''Les Semi-tanks''' : ce sont des cartes avec beacoups de point de vie et des dégats faible qui coûte peu d'élixir (2 à 5 élixir) qui vont généralement servir pour la défense.
 *'''Les win-condition''' : ce sont des cartes qui se dirige directement sur la tour en ignorant toutes les autres cartes, avec un coût en élixir variable (2 à 8 élixir).
 *'''Les sorts''' : ce sont des cartes qui peuvent se lancer partout sur la map et qui ne lâche pas de troupe. Cela va uniquement faire des dégats au troupe adverse ou au tour. Il existe deux types de sorts, les petits sorts (2 à 3 d'élixir) qui ont un large rayon avec de faible dégats et les gros sorts (4 à 6 d'élixir) qui ont un faible rayon avec des gros dégats.
-*Les supports : Ce sont des carte qui vont accompagner les tanks, les win condition afin d'apporter de l'aide à ces troupes. Ces cartes ont généralements des effets un peu spéciaux très peu lié au dégats mais souvent à la neutralisation temporaire des cartes adverses (1 à 6 d'élixir)
+*'''Les supports''': Ce sont des carte qui vont accompagner les tanks, les win condition afin d'apporter de l'aide à ces troupes. Ces cartes ont généralements des effets un peu spéciaux très peu lié au dégats mais souvent à la neutralisation temporaire des cartes adverses (1 à 6 d'élixir)
 *'''Les DPS''' : ce sont des cartes qui vont être concentré sur les dégats avec un souvent une cible unique (4 à 7 d'élixir)
 *'''Les batiments''' : ce sont des carte seulement posable dans sa propre moitié de terrain, qui ne peuvent pas bouger. Ce sont des cartes uniquements défensives pour protéger ses tours (3 à 6 d'élixir).
 *'''Les cycles''' : ce sont des petits cartes à l'utilité limité qui va permettre de faire tourner le deck avec un très faible coût d'élixir (1 à 2 élixir).
@@ -85,12 +85,19 @@ Prenons l'exemple d'un deck pour expliquer les règles à respecter.
 
 Dans ce deck, on a donc nos huit cartes, nos deux évolutions en première et deuxième place et notre troupe de tour. 
 La première carte, le géant royal '''mi tank mi win condition''', s'approche de la tour et tire à coup de canon dessus. 
+
 La deuxième carte le chasseur est un '''mi DPS mi support''' grâce à son évolution, il fait de gros dégâts grâce à son fusil et peut piéger grâce à un filet les troupes adverses. 
+
 La troisième carte le fantôme est '''semi-tank'''. 
+
 La quatrième carte le pêcheur est '''un support défensif''', qui peut éloigner les troupes de ses tours. 
+
 La  cinquième la boule de feu est notre '''gros sort'''. 
+
 La sixième les squelettes sont notre carte '''cycle''' de même que la septième est '''mi cycle mi support.''' 
+
 Enfin la dernière carte la bûche constitue notre '''petit sort'''. 
+
 On donc l'exemple ici d'un deck très fort qui respecte les règles de bases de la '''création d'un deck.''' 
 
 ==Mode de jeu==
