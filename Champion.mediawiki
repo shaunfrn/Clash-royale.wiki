@@ -1,13 +1,13 @@
-En Octobre 2021 Supercel vont sortir un tout nouveux type de crate qui sont '''les champions''' : le jeux dispose actuellement de 8 champions.
+En Octobre 2021 Supercell vont sortir un tout nouveaux type de carte qui sont '''les champions''' : le jeux dispose actuellement de 8 champions.
 
-Ces cartes sont tres speciale car il ne peux en avoir qu'un seul par deck et ils ont tous des capaciter propre a chaqu'un qui leur permet d'etre extremement fort et indispensable dans la majoriter des decks qui sont souvent crée autour d'eux 
-voici quelque champion et leur capaciter : 
+Ces cartes sont très spéciales car il ne peux en avoir qu'un seul par deck et ils ont tous des capacité propre a chacun qui leur permet d'être extrêmement fort et indispensable dans la majorité des decks qui sont souvent crée autour d'eux.
+voici quelque champion et leur capacité : 
 
-*voici '''Le petit Prince''', cette carte est tres interesante car il attaque de plus en plus vite quand il ne bouge pas se qui permetde supprimer les grosse troupe tres rapidement. De plus la capaciter du petit Prince est d'appeler sont gardien qui est une uniter avec pas mal de point de vie qui permet de le proteger.
+*voici '''Le petit Prince''', cette carte est très intéressante car il attaque de plus en plus vite quand il ne bouge pas se qui permet de supprimer les grosse troupe très rapidement. De plus la capacité du petit Prince est d'appeler son gardien qui est une unité avec pas mal de point de vie qui permet de protéger le petit prince.
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/812e35d7-d3bb-4e7c-9d64-57b0c5221e48" />
 
-* voici ''' La Reine Des Archeres''' cette championne est une carte tres forte car elle attaque de loins et fait de gros degat, de plus sa capaciter lui permet de se camoufler et augmente sa vitesse d'attaque se qui lui permet d'etre tres versatile et fait beaucoup de value ( le nombre d'elexire poser pour le nombre d'elxire que l'adversaire a poser
+* Voici ''' La Reine Des Archeres''' cette championne est une carte très forte car elle attaque de loin et fait de gros dégât, de plus sa capacité lui permet de se camoufler et augmente sa vitesse d'attaque ce qui lui permet d'être très polyvalente et fait beaucoup de value ( le nombre d'élixir poser pour le nombre d'élixir que l'adversaire a poser)
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/193e6860-0770-47c4-935c-e5ebc374f5fd" />
 
-*voici ''' Le Roi Squelette''' , cette carte est un tank qui attaque au corps a corps en zone ,il detiens beaucoup de piont de vie et detiens aussi une capaciter special qui lui permet de recupere les ames de troupes qui meurt sur le plateau qui il est poser et qui apres l'activation fait apparetre des squelette pour le nombre d'ames recuperer se qui peut etre tres interesant que sa soit en attaque ou en defence 
+*Voici ''' Le Roi Squelette''' , cet carte est un tank qui attaque au corps a corps en zone ,il détiens beaucoup de point de vie et détiens aussi une capacité spéciale qui lui permet de récupérer les âmes de troupes qui meurt sur le plateau quand il est posé et qui après l'activation fait apparaitre des squelettes proportionnellement au nombre d'âmes récupérés ce qui peut être très intéressant pour surprendre et déborder l'adversaire.
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/48f45405-feea-4471-b2b4-0c07e9741162" />
