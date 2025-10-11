@@ -3,7 +3,7 @@ En Octobre 2021 Supercell vont sortir un tout nouveaux type de carte qui sont ''
 Ces cartes sont très spéciales car il ne peux en avoir qu'un seul par deck et ils ont tous des capacité propre a chacun qui leur permet d'être extrêmement fort et indispensable dans la majorité des decks qui sont souvent crée autour d'eux.
 voici quelque champion et leur capacité : 
 
-*voici '''Le petit Prince''', cette carte est très intéressante car il attaque de plus en plus vite quand il ne bouge pas se qui permet de supprimer les grosse troupe très rapidement. De plus la capacité du petit Prince est d'appeler son gardien qui est une unité avec pas mal de point de vie qui permet de protéger le petit prince.
+*Voici '''Le petit Prince''', cette carte est très intéressante car il attaque de plus en plus vite quand il ne bouge pas se qui permet de supprimer les grosse troupe très rapidement. De plus la capacité du petit Prince est d'appeler son gardien qui est une unité avec pas mal de point de vie qui permet de protéger le petit prince.
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/812e35d7-d3bb-4e7c-9d64-57b0c5221e48" />
 
 * Voici ''' La Reine Des Archeres''' cette championne est une carte très forte car elle attaque de loin et fait de gros dégât, de plus sa capacité lui permet de se camoufler et augmente sa vitesse d'attaque ce qui lui permet d'être très polyvalente et fait beaucoup de value ( le nombre d'élixir poser pour le nombre d'élixir que l'adversaire a poser)
