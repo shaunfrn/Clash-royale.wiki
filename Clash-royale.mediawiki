@@ -9,7 +9,7 @@
 ==Présentation du jeu==
 
 
-'''Clash royale''' est un '''jeu vidéo de duel stratégique en temps réel''' sur mobile mettant en scènes les royales,les personnages mythiques de '''Clash of clans'''. Développer et édité par '''Supercell''' le jeu fonctionne en partie de '''3 minutes'''. Avant chaque partie, les joueurs préparent un '''deck de 8 cartes''' et peuvent aussi choisir une carte "troupe de tour" pour pouvoir défendre leurs tours. Leur but dans une partie est de détruire les trois tours ou détruire plus de tours que son adversaire avant la fin du temps donée. Il existe deux types de tours différentes, celles sur la gauche et la droite qui sont des tours "secondaires" et celui "du roi" qui permet a ca destruction la victoire total dans la partie. Cependant, si le nombre de tour détruite excepté la tour du roi est le même que celui de l'adversaire, une mort subite ce lance de '''2 minutes'''.
+'''Clash royale''' est un '''jeu vidéo de duel stratégique en temps réel''' sur mobile mettant en scènes les royales,les personnages mythiques de '''Clash of clans'''. Développer et édité par '''Supercell''' le jeu fonctionne en partie de '''3 minutes'''. Avant chaque partie, les joueurs préparent un '''deck de 8 cartes''' et peuvent aussi choisir une carte "troupe de tour" pour pouvoir défendre leurs tours. Leur but dans une partie est de détruire les trois tours ou détruire plus de tours que son adversaire avant la fin du temps donée. Il existe deux types de tours différentes, celles sur la gauche et la droite qui sont des tours "de princesses" et celui "du roi" qui permet a ca destruction la victoire total dans la partie. Cependant, si le nombre de tour détruite excepté la tour du roi est le même que celui de l'adversaire, une mort subite ce lance de '''2 minutes'''.
 
 <img width="293" height="490" alt="image" src="https://github.com/user-attachments/assets/87a6c975-7e78-4d72-98b6-79680ecbb4b0" />
 
@@ -29,12 +29,41 @@ Fondé en '''2010''', '''Supercell''' est un studio finlandais de développement
 <img width="486" height="262" alt="image" src="https://github.com/user-attachments/assets/2953ce25-48ee-46c4-bbb4-06561b52ec75" />
 
 
+===Présentation des différents jeux : ===
 
+*'''Clash of Clans''',un jeu vidéo mobile de stratégie en temps réel multijoueur, sorti le '''2 août 2012 sur IOS''' et le '''7 octobre 2013 sur Android'''
+
+*'''Boom Beach'''
+
+*'''Brawl stars'''
+
+*'''Hay day'''
+
+*'''Squads Busters'''
 
 
 
 ==Explication de la stratégie==
-Le concept est simple, détruire les tours adverses. Comme epxliqué précemment il y  des tours prioritaires avec des lanes pour chacunes des deux tours de princesses adverses. Pour détruire celle-ci, chaque joueurs est muni d'un deck choisi avant le combat. Ce deck composé de 8 carte donne la possibilité de choisir entre 4 cartes du deck afin de les poser en sachant que chaques cartes posés libère une place pour une autre carte du deck avec ainsi un cycle infini de nos 8 cartes qui défilent. Chaque carte possède un coût en élixir et chaque joueur possède une barre d'élixir avec un maximum de 10 qui se recharge dans le temps. Grâce à ce système, le but du jeu va être de poser des cartes pour défendre et attaquer les tours adverses.           Conseils pour une stratégie plus complexe :  *Toujours penser à l'élixir adverses. Essayer de devnir le nombre d'élixir adverse permet de savoir si nous sommes en davatange ou en désavantage afin d'agir.  *Essayer de deviner le cycle de l'adversaire. Cela peut permettre de savoir laquelles de ces 8 cartes l'adversaires à en main afin d'en tirer des avantages.  *Ne pas céder à la pression, toujours analyser.  Tomber sous la pression vous fera perdre en réflexion, en efficacité, et en précision, quoique la situation soit il faut garder son calme.   *Comprendre l'over-attaque/l'over-défense. Savoir combien d'élixir l'adversaire à posé pour son attaque et combien vous en avez posé pour la défense pour savoir si il est temps de passer à l'attaque ou de rester silencieux pour faire croire à l'adversaire que vous avez le même nombre d'élixir. *Contruire des push cohérent. Savoir ce que l'adversaire permet de prédire ce qu'il va défendre et en créer un push qui sera résitant à cette défense. 
+
+Le concept est simple, détruire les tours adverses. Comme expliqué précedemment, il y a des tours prioritaires avec des '''lignes d'attaques''' pour chacunes des deux tours de princesses adverses. Pour détruire celle-ci, chaque joueurs est muni '''d'un deck choisi avant le combat'''. Ce deck composé de '''8 cartes''' donne la possibilité durant le duel de choisir entre '''4 cartes''' du deck choisi aléatoirement afin de les poser en sachant que '''chaque carte posé libère une place pour une autre carte du deck''' avec ainsi un cycle infini de nos 8 cartes qui défilent. '''Chaque carte possède un coût en élixir''' et chaque joueur possède une barre d'élixir avec un maximum de 10 qui se recharge dans le temps. Grâce à ce système, le but du jeu va être de poser des cartes pour défendre et attaquer les tours adverses.           
+
+<img width="469" height="394" alt="image" src="https://github.com/user-attachments/assets/bfd1fe79-19d6-4723-9a27-ce359168b0c5" />
+
+
+
+===Conseils pour une stratégie plus complexe :  ===
+
+
+*Toujours '''penser à l'élixir adverses'''. Essayer de deviner le nombre d'élixir adverse permet de savoir si nous sommes en avantage ou en désavantage afin d'agir.  
+
+
+*Essayer de '''deviner le cycle de l'adversaire'''. Cela peut permettre de savoir laquelle de ces 8 cartes l'adversaires à en main afin d'en tirer des avantages.  
+
+*'''Ne pas céder à la pression, toujours analyser'''. Tomber sous la pression vous fera perdre en réflexion, en efficacité, et en précision, quoique la situation soit il faut garder son calme.   
+
+*Comprendre '''l'over-attaque/l'over-défense'''. Savoir combien d'élixir l'adversaire à posé pour son attaque et combien vous en avez posé pour la défense pour savoir si il est temps de passer à l'attaque ou de rester silencieux pour faire croire à l'adversaire que vous avez le même nombre d'élixir.
+ 
+*'''Contruire des push (des attaques) cohérent'''. Savoir ce que l'adversaire permet de prédire ce qu'il va défendre et en créer un push qui sera résitant à cette défense. 
 
 ==Méta==
 
