@@ -50,31 +50,31 @@ On nous y indique donc le nom du deck, le contenu du deck, le joueur l'utilisant
 ==Evolution==
 <img width="792" height="373" alt="image" src="https://github.com/user-attachments/assets/3d221eb1-d8ac-429b-a35d-21f2d7c6de20" />
 
-Au fils du temps pour renouvler Le jeux, Supercell a fini par ajoutée differentes evolution.
+Au fils du temps pour renouveler Le jeux, Supercell a fini par ajoutée différentes évolutions.
 
-le concepte, ameliorer une carte en la posant plusieur fois (qui varie selon les cartes allant de 1 a 2) dans une partie qui a des capaciter ameliorer.
-de nos jour il existe  
+Le concept est  d'amélioré une carte en la posant plusieurs fois (qui varie selon les cartes allant de 1 a 2) dans une partie qui a des capaciter améliorer.
+De nos jour il existe :   
 '''37 evolution''' dans le jeux dont par exemple :
  
-*L'evolution du squelette qui, quant on la pose pour la troisieme fois permet au squelette de se dedoubler a chaque coups qu'il porte 
+*L'évolution du squelette qui, quand on la pose pour la troisième fois permet au squelette de se dédoubler a chaque coups qu'il porte 
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/2270ad69-9251-433b-9c99-576873a300f8" />
 
-*il y a aussi par exemple le canon evoluer qui lui aussi au bout de deux cicle lance de bombe au moment ou il est poser 
+*il y a aussi par exemple le canon evolué qui lui aussi au bout de deux cycle lance des bombes au moment ou il est posé 
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/f43f54e2-724f-4ce1-9559-6c7825f4bcba" />
 
-*la sorciere detiens aussi une evolution qui lui permet de recuperer des poins de vie pour chaqu'un de ces  squelette qui meurt 
+*la sorcière détiens aussi une évolution qui lui permet de récupérer des points de vie pour chacun de ces  squelettes qui meurt 
 
 <img width="150" height="200" alt="image" src="https://github.com/user-attachments/assets/63121ef5-6988-4672-964d-bdc405e2f802" />
  
 
-toutes ces evolution on reelement donner un second soufle au jeux et la rendue plus strategique 
-pour plus d'information vous pouvez visiter le site [[https://supercell.com/en/games/clashroyale/   Supercel]]
+Toutes ces évolutions ont réellement donné un second souffle au jeux et la rendue plus stratégique 
+pour plus d'informations vous pouvez visiter le site [[https://supercell.com/en/games/clashroyale/   Supercel]]
 
 
-pour avoir ces evolution il faut avoir des petit fragment d'evolution qui sont disponible dans la boutique ou dans le passe gratuit.
-il faut en rasamble 6 pour pouvoir une evolution complette donc attention a ne pas les utiliser betement 
+Pour avoir ces évolutions, il faut avoir des petit fragment d'évolutions qui sont disponibles dans la boutique ou dans le pass gratuit.
+il faut en rassembler 6 pour pouvoir une évolution complète donc il faut faire attention a ne pas les utiliser bêtement 
 
 <img width="200" height="180" alt="image" src="https://github.com/user-attachments/assets/deca1950-fc68-4ca7-83d4-9bd07d704ad4" />
 
