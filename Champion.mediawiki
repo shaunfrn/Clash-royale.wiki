@@ -1,4 +1,3 @@
-==Champion==
 En Octobre 2021 Supercel vont sortir un tout nouveux type de crate qui sont '''les champions''' : le jeux dispose actuellement de 8 champions.
 
 Ces cartes sont tres speciale car il ne peux en avoir qu'un seul par deck et ils ont tous des capaciter propre a chaqu'un qui leur permet d'etre extremement fort et indispensable dans la majoriter des decks qui sont souvent crée autour d'eux 
