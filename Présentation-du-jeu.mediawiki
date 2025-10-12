@@ -1,0 +1,10 @@
+==Présentation du jeu==
+
+
+'''Clash royale''' est un '''jeu vidéo de duel stratégique en temps réel''' sur mobile mettant en scènes les royales,les personnages mythiques de '''Clash of clans'''. Développer et édité par '''Supercell''' le jeu fonctionne en partie de '''3 minutes'''. Avant chaque partie, les joueurs préparent un '''deck de 8 cartes''' et peuvent aussi choisir une carte "troupe de tour" pour pouvoir défendre leurs tours. Leur but dans une partie est de détruire les trois tours ou détruire plus de tours que son adversaire avant la fin du temps donée. Il existe deux types de tours différentes, celles sur la gauche et la droite qui sont des tours "de princesses" et celui "du roi" qui permet a ca destruction la victoire total dans la partie. Cependant, si le nombre de tour détruite excepté la tour du roi est le même que celui de l'adversaire, une mort subite ce lance de '''2 minutes'''.
+
+<img width="293" height="490" alt="image" src="https://github.com/user-attachments/assets/87a6c975-7e78-4d72-98b6-79680ecbb4b0" />
+
+
+
+Le jeu nous permet à chaque victoire de gagner '''des trophées''' et '''des coffres'''. Les trophées nous permet d'augmenter d'arène pour pouvoir combattre des adversaires de plus en plus fort et stratégique. Plus les arènes augmentent plus les cartes augmentent en niveau et en variété. Ce qui permet de varié les stratégies de combat. Le jeu se base aussi sur un système d'élexir qui permet de poser les cartes qui coutent un certain nombre d'élexir entre 0 et 10.
