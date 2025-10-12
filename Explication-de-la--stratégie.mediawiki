@@ -1,0 +1,21 @@
+==Explication de la stratégie==
+
+Le concept est simple, détruire les tours adverses. Comme expliqué précedemment, il y a des tours prioritaires avec des '''lignes d'attaques''' pour chacunes des deux tours de princesses adverses. Pour détruire celle-ci, chaque joueurs est muni '''d'un deck choisi avant le combat'''. Ce deck composé de '''8 cartes''' donne la possibilité durant le duel de choisir entre '''4 cartes''' du deck choisi aléatoirement afin de les poser en sachant que '''chaque carte posé libère une place pour une autre carte du deck''' avec ainsi un cycle infini de nos 8 cartes qui défilent. '''Chaque carte possède un coût en élixir''' et chaque joueur possède une barre d'élixir avec un maximum de 10 qui se recharge dans le temps. Grâce à ce système, le but du jeu va être de poser des cartes pour défendre et attaquer les tours adverses.           
+
+<img width="469" height="394" alt="image" src="https://github.com/user-attachments/assets/bfd1fe79-19d6-4723-9a27-ce359168b0c5" />
+
+
+
+===Conseils pour une stratégie plus complexe :  ===
+
+
+*Toujours '''penser à l'élixir adverses'''. Essayer de deviner le nombre d'élixir adverse permet de savoir si nous sommes en avantage ou en désavantage afin d'agir.  
+
+
+*Essayer de '''deviner le cycle de l'adversaire'''. Cela peut permettre de savoir laquelle de ces 8 cartes l'adversaires à en main afin d'en tirer des avantages.  
+
+*'''Ne pas céder à la pression, toujours analyser'''. Tomber sous la pression vous fera perdre en réflexion, en efficacité, et en précision, quoique la situation soit il faut garder son calme.   
+
+*Comprendre '''l'over-attaque/l'over-défense'''. Savoir combien d'élixir l'adversaire à posé pour son attaque et combien vous en avez posé pour la défense pour savoir si il est temps de passer à l'attaque ou de rester silencieux pour faire croire à l'adversaire que vous avez le même nombre d'élixir.
+ 
+*'''Contruire des push (des attaques) cohérent'''. Savoir ce que l'adversaire permet de prédire ce qu'il va défendre et en créer un push qui sera résitant à cette défense. 
