@@ -1,9 +1,10 @@
 Depuis sa creation le jeu a connue de nombreu mode de jeu, certains definitifs et d'autres temporaires.
 
 La plus part on le meme principe que le mode clasique expliquer plus haut mais avec certaine modification. 
-d'autre n'ont pas de raport direct comme le mode merge tactique qui est un mode assez resant dans clash royal.
-ce mode est un comba de plateux en tour par tour  avec les cartes de clash royal.
-Se mode de jeux se joue avec trois autre joueur.
+D'autre n'ont pas de raport direct comme le mode merge tactique qui est un mode assez resant dans clash royal.
+Ce mode est un comba de plateux en tour par tour  avec les cartes de clash royal.
+Merge tactique se joue avec trois autre joueur.
+![capture_temp](https://github.com/user-attachments/assets/056b7219-8935-4b43-ae12-1247699195f5)
 
 
 Il consiste a créer so equipe avec des carte que mon pouvons acheter ou vendre selon les besoins les cartes varient de 2 a 5 d'elexire se qui reflète leur force. de plus ce jeux a intégré des bonus selon des familles qui améliore grandement les equipe et permetteent de remporter des victoir plus facilement.
